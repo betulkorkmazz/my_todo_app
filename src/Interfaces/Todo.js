@@ -1,0 +1,5 @@
+export const TodoModel = {
+  id: 0,
+  text: "",
+  completed: false
+};
